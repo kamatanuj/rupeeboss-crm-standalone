@@ -1,0 +1,13 @@
+{
+  "name": "rupeeboss-crm-standalone",
+  "version": "1.0.0",
+  "description": "Standalone Rupeeboss CRM - Works on any static hosting",
+  "scripts": {
+    "deploy:cf": "wrangler pages deploy . --project-name=rupeeboss-standalone",
+    "deploy:netlify": "netlify deploy --prod --dir=.",
+    "deploy:vercel": "vercel --prod"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
